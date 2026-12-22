@@ -1,0 +1,13 @@
+plugins {
+	id 'java'
+}
+
+version = '0.1.0+26.3'
+group = 'com.slimefun.fabric'
+
+processResources {
+	inputs.property "version", version
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}

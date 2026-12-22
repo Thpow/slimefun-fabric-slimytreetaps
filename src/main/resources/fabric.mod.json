@@ -1,0 +1,16 @@
+{
+ "schemaVersion": 1,
+ "id": "slimefun-slimytreetaps",
+ "version": "0.1.0+26.3",
+ "name": "Slimefun SlimyTreeTaps (Fabric)",
+ "description": "Tap unstripped logs for resin (12/24/32%) or scrape for amber (16%). Data addon for slimefun-fabric core, MC 26.3.",
+ "authors": [
+  "Slimefun addon authors / port by Devin"
+ ],
+ "license": "GPL-3.0",
+ "environment": "*",
+ "depends": {
+  "slimefun": "*",
+  "minecraft": "26.3"
+ }
+}
